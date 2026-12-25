@@ -1,68 +1,38 @@
-<h1 align="center">
-  Hi 👋, I'm Ye Myint Htet
-</h1>
+<h1 align="center">Hi, I'm Ye Myint Htet 👋</h1>
 
-<h3 align="center">
-  Senior Full Stack Developer | React.js • Node.js • MongoDB
-</h3>
+<h3 align="center">Full-Stack Developer · React.js · Node.js · MongoDB</h3>
 
 <p align="center">
-  Full Stack Developer from Myanmar focused on building scalable web applications,
-  enterprise dashboards, data management systems, reporting solutions, and REST API integrations.
+  I build reliable applications for ESG reporting, carbon management,
+  and HR operations.
 </p>
 
----
+### About me
 
-### 👨‍💻 About Me
+I'm a full-stack developer from Mandalay, Myanmar, with over four years
+of experience building data-driven web applications. My work spans
+responsive interfaces, backend services, dashboards, and reporting
+workflows.
 
-- 💼 Working as a **Senior Full Stack Developer**
-- 🚀 Experienced in building **enterprise full-stack web applications**
-- ⚛️ Strong experience with **React.js, MobX, Node.js, Express.js, and MongoDB**
-- 📊 Experienced with **dashboards, data visualization, reporting, and complex data workflows**
-- 🔌 Experienced in **REST API integration and full-stack feature development**
-- ⚡ Worked with **Redis caching, MongoDB aggregation, and application performance optimization**
-- 📄 Built **Excel import/export and reporting workflows**
-- 🌱 Continuously improving my knowledge of modern full-stack architecture and **Next.js**
-- 💬 Ask me about **React, Node.js, Express, MongoDB, MobX, and MERN Stack**
-- 📫 Reach me at **yemyinthtet99999@gmail.com**
+I've contributed to products including NXStart, Blue Onion, NXMap,
+and Alliance HRMS.
 
----
+### What I work with
 
-### 🛠️ Languages and Technologies
-
-#### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,bootstrap,vite" />
-</p>
-
-#### Backend & APIs
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-#### Database & Caching
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,redis,mysql" />
-</p>
-
-#### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,linux,vscode" />
-</p>
-
----
-
-### 💼 Technical Experience
-
-- **Frontend:** React.js, JavaScript, TypeScript, MobX, React Router, Tailwind CSS, Bootstrap
+- **Frontend:** React.js, JavaScript, TypeScript, MobX, Tailwind CSS
 - **Backend:** Node.js, Express.js, REST APIs
-- **Database:** MongoDB, Mongoose, MongoDB Aggregation
-- **Performance:** Redis, caching, request optimization, database indexing
-- **Visualization:** Recharts, C3.js
-- **Data & Reporting:** ExcelJS, XLSX, Excel import/export, reporting workflows
-- **Testing:** Vitest, Jest
-- **Tools:** Git, Postman, Vite
+- **Data:** MongoDB, Microsoft SQL, Mongoose, Redis
+- **Delivery:** Git, GitHub Actions, Azure Pipelines
+
+### Selected work
+
+- **NXStart** — ESG reporting, data entry, targets, and dashboards.
+- **Blue Onion** — Carbon accounting and ESG assurance workflows.
+- **NXMap** — Emissions management and organization-level reporting.
+- **Alliance HRMS** — Leave, attendance, and reporting workflows.
+
+### Connect
+
+- **Email:** yemyinthtet99999@gmail.com
+- **GitHub:** [YeHtet99](https://github.com/YeHtet99)
+- **LinkedIn:** [Ye Myint Htet](https://www.linkedin.com/in/ye-myint-htet-73a88122a/)
