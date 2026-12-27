@@ -3,7 +3,7 @@
 </h1>
 
 <h3 align="center">
-  Senior Full Stack Developer | React.js · Node.js · MongoDB
+  Software Engineer | Full-Stack Development · React.js · Node.js · Express.js · MongoDB
 </h3>
 
 <p align="center">
